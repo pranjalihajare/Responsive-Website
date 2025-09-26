@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FashionForward</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="logo">
+        <svg class="logo-icon" fill="none" viewBox="0 0 48 48">
+          <path clip-rule="evenodd" d="M24 4H6V17.3333V30.6667H24V44H42V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"/>
+        </svg>
+        <span class="logo-text">FashionForward</span>
+      </div>
+
+      <!-- Navigation -->
+      <input type="checkbox" id="menu-toggle">
+      <label for="menu-toggle" class="menu-icon">&#9776;</label>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#">New Arrivals</a></li>
+          <li><a href="#">Men</a></li>
+          <li><a href="#">Women</a></li>
+          <li><a href="#">Accessories</a></li>
+          <li><a href="#">Sale</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <div class="container main-content">
+      <div class="product-image">
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4OWJ1RhRWqlaBCgIQw-b9gHQVjFjemkOH66NWOBX-G484rAuxlDdv9Z1mfzThoErgCTJ1LfzHm2ctWpmTs3huZ22hCN5M7X63uxWfUCb1dVc76VmIzM6a_mK1Eet-xAMCtUfMXaZlXe72ahvqp1xIzdMc6xqxQiYlxHwYNPCUlbQcA6yCc44xwtsI0oAziqjIEVgxd41lO3MxLSI_PpnOxR4oAGOhW87nsi5RASQ3uNGjyWgDYxHfiPrBcJkEGji67bUZKN8RQS4U" alt="Summer Breeze Dress">
+      </div>
+
+      <div class="product-details">
+        <nav class="breadcrumb">
+          <a href="#">Clothing</a> &gt; <span>Dresses</span>
+        </nav>
+        <h1>Summer Breeze Dress</h1>
+        <p class="brand">By FashionForward</p>
+        <p class="price">$79.99</p>
+        <p class="description">
+          This elegant summer dress is perfect for any occasion. Made from lightweight, breathable fabric, it features a flattering silhouette and a vibrant floral print. Available in multiple sizes.
+        </p>
+
+        <div class="product-form">
+          <div class="form-group">
+            <label for="size">Size</label>
+            <select id="size">
+              <option>Select Size</option>
+              <option>XS</option>
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+              <option>XL</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="quantity">Quantity</label>
+            <select id="quantity">
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5</option>
+            </select>
+          </div>
+        </div>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
