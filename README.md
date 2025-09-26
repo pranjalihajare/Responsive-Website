@@ -1,4 +1,4 @@
-# FashionForward Responsive Product Page
+# FashionForward Responsive Website
 
 ## Overview
 A responsive e-commerce product page built with **HTML and CSS**, featuring a product image, details, size & quantity selectors, and an add-to-cart button. The navigation menu **collapses on mobile** without using JavaScript.
